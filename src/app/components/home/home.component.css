@@ -1,0 +1,124 @@
+/* ===== Sección Hero ===== */
+.home-container {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background-image: url('https://i.postimg.cc/C1Mxv5mv/aesthetic-wallpapers-iphone-4k-10693.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: rgb(61, 61, 61);
+}
+
+.titulo {
+  font-size: 64px;
+  font-weight: bold;
+}
+
+.subtitulo {
+  font-size: 20px;
+  margin: 10px 0 30px;
+}
+
+.acciones {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-principal {
+  background-color: white;
+  color: #6a1b9a;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-principal:hover {
+  background-color: #f3e5f5;
+}
+
+.btn-secundario {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-secundario:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== Galería ===== */
+.galeria-section {
+  padding: 50px 20px;
+  background-color: #fafafa;
+}
+
+.galeria-titulo {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #6a1b9a;
+  margin-bottom: 20px;
+}
+
+.galeria {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.galeria img {
+  height: 250px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* ===== Animaciones ===== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade {
+  animation: fadeInUp 1s ease forwards;
+}
+
+.animate-fade-delay {
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.animate-fade-delay2 {
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.6s;
+}

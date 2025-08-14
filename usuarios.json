@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "2f25",
+      "nombre": "JAJA",
+      "usuario": "Chris",
+      "password": ""
+    },
+    {
+      "id": "187c",
+      "nombre": "jaajaj",
+      "usuario": "prueba",
+      "password": "123456"
+    },
+    {
+      "id": "8758",
+      "nombre": "jajaj",
+      "usuario": "hola",
+      "password": "1234567"
+    },
+    {
+      "id": "eea0",
+      "nombre": "hola",
+      "usuario": "admin",
+      "password": "123456789"
+    },
+    {
+      "id": "c05e",
+      "nombre": "josefa",
+      "usuario": "josefina",
+      "password": "jose123"
+    }
+  ]
+}

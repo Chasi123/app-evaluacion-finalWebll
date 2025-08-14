@@ -1,0 +1,13 @@
+<div class="contenedor-libros">
+  @for (libro of libros; track $index) {
+    <div class="tarjeta-libro">
+      <h3 class="titulo">{{ libro.titulo | tituloLibro }}</h3>
+      <p class="anio"> {{ libro.aPublicacion }}</p>
+      <p class="precio">{{ libro.precio | precio: 'USD'}}</p>
+      <p class="autor">{{ libro.autor }}</p>
+      <div class="acciones">
+        <button (click)="eliminar(libro.id)" class="btn-eliminar">Eliminar</button>
+      </div>
+    </div>
+  }
+</div>
